@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The zero input allows the tuple in which every coordinate is zero.",
+      "clause": "domain",
+      "conclusion": "The target includes every admissible ordered tuple in the source domain.",
+      "definitions": "The ordered product assigns one coordinate to each of the four named variables.",
+      "dependencies": "A product of four natural-number types gives precisely the requested domain.",
+      "hypotheses": "Every coordinate is required to be a nonnegative integer, without a positive lower bound.",
+      "nonvacuity": "At input eight a representation has first and third coordinates both zero.",
+      "quantifiers": "Every tuple has four natural coordinates, including all allowed zero values.",
+      "scope_and_credit": "Line five sets the domain and the example at line thirteen confirms its zero boundary.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-zero tuple is invariant under permutations, unlike the examples with unequal coordinates.",
+      "clause": "order",
+      "conclusion": "The target makes no identification between coordinate permutations or sign choices.",
+      "definitions": "The tuple pattern assigns the two fourth powers to positions one and three.",
+      "dependencies": "The product decomposition assigns a fixed role to each of the four natural components.",
+      "hypotheses": "The two square terms occur in positions two and four with their own coefficients.",
+      "nonvacuity": "At seven the proposed tuple has second coordinate two and fourth coordinate seven.",
+      "quantifiers": "Every witness is read in the four-coordinate order of the original expression.",
+      "scope_and_credit": "Line five specifies the role of each variable and line fourteen supplies a nontrivial example.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At input zero every term must vanish, so all four coordinates must vanish.",
+      "clause": "identity",
+      "conclusion": "The cleared equality forces divisibility of the last numerator by twenty-five and is equivalent to exact division.",
+      "definitions": "The equality multiplies the whole rational expression by twenty-five.",
+      "dependencies": "Multiplying or dividing by the nonzero denominator preserves equality in the rational numbers.",
+      "hypotheses": "The two unscaled terms are multiplied by twenty-five, while the other two are added directly.",
+      "nonvacuity": "For input seven, the first two terms give five and the last numerator is fifty.",
+      "quantifiers": "The candidate relation applies to every natural input and ordered quadruple.",
+      "scope_and_credit": "Line five gives the source expression and the outside definition explicitly requires divisibility.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero input is essential and is supplied by the all-zero tuple.",
+      "clause": "nonnegative",
+      "conclusion": "The target requires a representation for every integer in the nonnegative domain.",
+      "definitions": "The domain includes zero as well as the strictly positive integers.",
+      "dependencies": "The natural-number input type enforces the nonnegative domain without a separate guard.",
+      "hypotheses": "No assumption about a particular residue class or existing representation is added.",
+      "nonvacuity": "The first source example supplies a witness at the lower endpoint.",
+      "quantifiers": "Every natural input is included, with no upper bound on the input.",
+      "scope_and_credit": "The first assertion of line six covers all nonnegative inputs and is distinct from the finite check on line seven.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero the all-zero tuple is allowed, and inputs beyond any finite check remain in the domain.",
+      "clause": "exists",
+      "conclusion": "The claim asks for a valid representation without specifying the count or imposing uniqueness.",
+      "definitions": "Positivity of the count means that the finite representation set is inhabited.",
+      "dependencies": "For a fixed input the nonnegative terms bound all coordinates, so the representation set is finite.",
+      "hypotheses": "Only the exact cleared equality and the natural coordinate conditions are imposed on the tuple.",
+      "nonvacuity": "The examples at zero and seven provide independent explicit representations.",
+      "quantifiers": "For each nonnegative input, at least one ordered tuple may be chosen depending on that input.",
+      "scope_and_credit": "The first part of line six asks for positivity and the later numerical result covers only a finite range.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "647ca416b9faa43f30ea7ec749d255200836cf6d87bde847610d3fed5292bbb2",
+  "repository": "lean4human/L4H-20261225-082204-0DC5-SunQuarticPairCoverage",
+  "reviewer_operation": "site-review-Rj4HpU6F2TWg-x7JDgE6BoIJNYZ89-WKmp4jYCeU7TQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The audit covers the exact ordered tuple relation, the full nonnegative domain including zero, and the existence of a witness for every input. The finite checks and the separate conjecture about singleton representations do not narrow this universal claim.",
+  "source_digest": "3ba4ef4a08412d63f3f14a8ac0ee4cd49f3fbcab0b98431c3bd912f68687f140",
+  "target_id": "proposition"
+}

@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "a,b,c,d nonnegative integers",
+      "id": "domain",
+      "lean_fragment": "t : Nat × Nat × Nat × Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a,b,c,d",
+      "id": "order",
+      "lean_fragment": "let (a, b, c, d) := t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a^4 + b^2 + (c^4 + d^2)/25",
+      "id": "identity",
+      "lean_fragment": "25 * n = 25 * (a ^ 4 + b ^ 2) + c ^ 4 + d ^ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for all n >= 0",
+      "id": "nonnegative",
+      "lean_fragment": "∀ n : Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) > 0",
+      "id": "exists",
+      "lean_fragment": "∃ t : Nat × Nat × Nat × Nat, sunQuarticPair n t",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-5920114b65bc159c2b74b370ee1cc2367ae756dc",
+  "reading": {
+    "en": {
+      "contribution": "A positive answer would also give the rational representation recorded by Sun.",
+      "credit": "Zhi-Wei Sun gave the counts and posed the two questions. JeremyDevs formalized the counting rule and eltociear separated the two claims. The scaling observation is due to kimihiro64. Smaran Reddy Damugatla reports a finite existence check.",
+      "motivation": "The last two terms share a divisibility constraint that restricts which pairs can occur.",
+      "statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\nIs $r(n)>0$ for every nonnegative integer $n$?",
+      "title": "Two fourth powers and two squares with denominator twenty-five"
+    },
+    "zh": {
+      "contribution": "肯定的回答还会推出孙智伟指出的非负有理数表示结论。",
+      "credit": "孙智伟给出数表并提出两个问题。JeremyDevs 写出计数的形式定义，eltociear 分列两个断言。kimihiro64 给出了关于缩放的论证，Smaran Reddy Damugatla 报告了有限范围的存在性检验。",
+      "motivation": "后两项受到共同的整除条件限制，只有部分参数组合可用。",
+      "statement": "对每个非负整数 $n$，令 $r(n)$ 为满足下式的非负整数有序四元组 $(a,b,c,d)$ 的个数。\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\n是否每个非负整数 $n$ 都满足 $r(n)>0$？",
+      "title": "分母为二十五的两个四次幂与两个平方"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-082204-0DC5-SunQuarticPairCoverage",
+  "review_scope": {
+    "boundary_cases": "The domain includes zero and has no upper bound.",
+    "correspondence": {
+      "conclusion": "At least one quadruple gives that integer.",
+      "correspondence": "Multiply both sides by twenty-five to avoid rounded division and enforce exact divisibility. The count is denoted by a different letter to avoid conflict with the first coordinate. Each coordinate is bounded at a fixed input by its own nonnegative summand. Existence is equivalent to positivity of the finite count.",
+      "definitions": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+      "hypotheses": "Every nonnegative integer.",
+      "reviewer": "site-review-Rj4HpU6F2TWg-x7JDgE6BoIJNYZ89-WKmp4jYCeU7TQ",
+      "scope": "The domain includes zero and has no upper bound.",
+      "source_statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\nIs $r(n)>0$ for every nonnegative integer $n$?"
+    },
+    "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+    "domains": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+    "nonvacuity": "The tuple of four zeros is the only representation at input zero. For input one the tuple with first coordinate one and all others zero is an example.",
+    "preparer": "site-publication-5920114b65bc159c2b74b370ee1cc2367ae756dc",
+    "reviewer": "site-review-Rj4HpU6F2TWg-x7JDgE6BoIJNYZ89-WKmp4jYCeU7TQ",
+    "source_sha256": "3ba4ef4a08412d63f3f14a8ac0ee4cd49f3fbcab0b98431c3bd912f68687f140",
+    "target_digest": "0a419be6e5b097342a4837a1f472a9f04307e7bbf3e00c0836cc4887caedcfa8"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Zhi-Wei Sun, OEIS A349942, revision thirteen, lines five and six, first part of the conjecture on line six.",
+    "path": "README.md",
+    "prior_credit": "Zhi-Wei Sun gave the counts and posed the two questions. JeremyDevs formalized the counting rule and eltociear separated the two claims. The scaling observation is due to kimihiro64. Smaran Reddy Damugatla reports a finite existence check.",
+    "revision": "5920114b65bc159c2b74b370ee1cc2367ae756dc",
+    "sha256": "3ba4ef4a08412d63f3f14a8ac0ee4cd49f3fbcab0b98431c3bd912f68687f140"
+  },
+  "source_digest": "3ba4ef4a08412d63f3f14a8ac0ee4cd49f3fbcab0b98431c3bd912f68687f140",
+  "sources": {
+    "README.md": {
+      "sha256": "3ba4ef4a08412d63f3f14a8ac0ee4cd49f3fbcab0b98431c3bd912f68687f140"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Init\n\ndef sunQuarticPair (n : Nat) (t : Nat × Nat × Nat × Nat) : Prop :=\n  let (a, b, c, d) := t\n  25 * n = 25 * (a ^ 4 + b ^ 2) + c ^ 4 + d ^ 2\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : Nat, ∃ t : Nat × Nat × Nat × Nat, sunQuarticPair n t\n",
+    "state": "preparing",
+    "target_digest": "0a419be6e5b097342a4837a1f472a9f04307e7bbf3e00c0836cc4887caedcfa8"
+  },
+  "target_id": "proposition"
+}
