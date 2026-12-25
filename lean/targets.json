@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "0a419be6e5b097342a4837a1f472a9f04307e7bbf3e00c0836cc4887caedcfa8",
-      "source": {
-        "revision": "5920114b65bc159c2b74b370ee1cc2367ae756dc",
-        "path": "README.md",
-        "sha256": "3ba4ef4a08412d63f3f14a8ac0ee4cd49f3fbcab0b98431c3bd912f68687f140",
-        "authors": [
-          "Zhi-Wei Sun"
-        ],
-        "locator": "Zhi-Wei Sun, OEIS A349942, revision thirteen, lines five and six, first part of the conjecture on line six.",
-        "prior_credit": "Zhi-Wei Sun gave the counts and posed the two questions. JeremyDevs formalized the counting rule and eltociear separated the two claims. The scaling observation is due to kimihiro64. Smaran Reddy Damugatla reports a finite existence check."
-      },
       "reading": {
         "en": {
           "statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\nIs $r(n)>0$ for every nonnegative integer $n$?",
@@ -35,7 +23,43 @@
           "title": "分母为二十五的两个四次幂与两个平方",
           "value": "肯定的回答还会推出孙智伟指出的非负有理数表示结论。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The domain includes zero and has no upper bound.",
+        "correspondence": {
+          "conclusion": "At least one quadruple gives that integer.",
+          "correspondence": "Multiply both sides by twenty-five to avoid rounded division and enforce exact divisibility. The count is denoted by a different letter to avoid conflict with the first coordinate. Each coordinate is bounded at a fixed input by its own nonnegative summand. Existence is equivalent to positivity of the finite count.",
+          "definitions": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+          "hypotheses": "Every nonnegative integer.",
+          "reviewer": "site-review-Rj4HpU6F2TWg-x7JDgE6BoIJNYZ89-WKmp4jYCeU7TQ",
+          "scope": "The domain includes zero and has no upper bound.",
+          "source_statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\nIs $r(n)>0$ for every nonnegative integer $n$?"
+        },
+        "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+        "domains": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+        "evidence": {
+          "audit_sha256": "9c317872f5a214418758c256b7128028a2d65fe08cf0a771afea2dd9f1929147",
+          "owner_pull_request": 1,
+          "proposal_sha256": "647ca416b9faa43f30ea7ec749d255200836cf6d87bde847610d3fed5292bbb2"
+        },
+        "nonvacuity": "The tuple of four zeros is the only representation at input zero. For input one the tuple with first coordinate one and all others zero is an example.",
+        "preparer": "site-publication-5920114b65bc159c2b74b370ee1cc2367ae756dc",
+        "reviewer": "site-review-Rj4HpU6F2TWg-x7JDgE6BoIJNYZ89-WKmp4jYCeU7TQ",
+        "source_sha256": "3ba4ef4a08412d63f3f14a8ac0ee4cd49f3fbcab0b98431c3bd912f68687f140",
+        "target_digest": "0a419be6e5b097342a4837a1f472a9f04307e7bbf3e00c0836cc4887caedcfa8"
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349942, revision thirteen, lines five and six, first part of the conjecture on line six.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun gave the counts and posed the two questions. JeremyDevs formalized the counting rule and eltociear separated the two claims. The scaling observation is due to kimihiro64. Smaran Reddy Damugatla reports a finite existence check.",
+        "revision": "5920114b65bc159c2b74b370ee1cc2367ae756dc",
+        "sha256": "3ba4ef4a08412d63f3f14a8ac0ee4cd49f3fbcab0b98431c3bd912f68687f140"
+      },
+      "state": "ready",
+      "target_digest": "0a419be6e5b097342a4837a1f472a9f04307e7bbf3e00c0836cc4887caedcfa8"
     }
   }
 }
